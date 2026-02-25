@@ -1,0 +1,75 @@
+{
+  "AppState_future": {
+    "profile": {
+      "name": "string",
+      "heightCm": "number",
+      "weightKg": "number"
+    },
+    "settings": {
+      "schedule": "object",
+      "strictMode": "object",
+      "sound": "object",
+      "music": "object",
+      "security": "object"
+    },
+    "plan": {
+      "diet": "DietPlan[]",
+      "workouts": "WorkoutPlan[]",
+      "missions": "Mission[]",
+      "content": "Lore[]"
+    },
+    "game": {
+      "rank": "string",
+      "lvl": "number",
+      "xp": "number",
+      "int": "number",
+      "streak": "number",
+      "aura": "number"
+    },
+    "logs": {
+      "days": "DayLog[]",
+      "events": "EventLog[]"
+    },
+    "db": {
+      "encrypted": "boolean",
+      "version": "number"
+    }
+  },
+  "schemas_examples": {
+    "DayLog": {
+      "date": "YYYY-MM-DD",
+      "blocks": "BlockLog[]",
+      "scores": "object",
+      "relapses": "object",
+      "sleep": "object",
+      "stress": "object"
+    },
+    "Mission": {
+      "id": "string",
+      "title": "string",
+      "pillar": "enum",
+      "difficulty": "1-5",
+      "xp": "number",
+      "status": "enum",
+      "deadline": "date?"
+    },
+    "Workout": {
+      "id": "string",
+      "name": "string",
+      "daysPerWeek": "number",
+      "sessions": "Session[]",
+      "progression": "object"
+    },
+    "Meal": {
+      "id": "string",
+      "name": "string",
+      "macros": "object",
+      "options": "MealOption[]"
+    },
+    "MentorScript": {
+      "id": "string",
+      "title": "string",
+      "steps": "(say|timer)[]"
+    }
+  }
+}
